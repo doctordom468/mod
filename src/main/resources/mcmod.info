@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "shadow",
+    "name": "Shadow",
+    "description": "Héroes, villanos, jefes, magia y supervivencia.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": ["Tú"]
+  }
+]
